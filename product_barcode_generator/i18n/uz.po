@@ -1,0 +1,603 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* product_barcode_generator
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 12:34+0000\n"
+"PO-Revision-Date: 2026-11-18 12:34+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_product.py:0
+msgid "%s barcode(s) generated."
+msgstr "%s ta shtrix-kod yaratildi."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid "(sequence not created yet)"
+msgstr "(ketma-ketlik hali yaratilmagan)"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"<b>Custom Template</b> — free format with\n"
+"                                   placeholders <code>{prefix}</code>,\n"
+"                                   <code>{seq}</code>, <code>{categ}</code>. No check\n"
+"                                   digit is added; use it for internal codes that do\n"
+"                                   not follow a GS1 standard."
+msgstr ""
+"<b>Maxsus shablon</b> — <code>{prefix}</code>, <code>{seq}</code>, "
+"<code>{categ}</code> o'rinbosarlari bilan erkin format. Nazorat raqami "
+"qo'shilmaydi; GS1 standartiga mos kelmaydigan ichki kodlar uchun."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"<b>EAN-13</b> — 13 digits: 12 body digits\n"
+"                                   (prefix + counter) followed by 1 check digit.\n"
+"                                   Most common retail barcode worldwide.\n"
+"                                   Example: prefix <code>200</code> + counter\n"
+"                                   <code>000000001</code> → body <code>200000000001</code>\n"
+"                                   → full <code>2000000000015</code>.\n"
+"                                   Prefixes 20–29 are reserved by GS1 for\n"
+"                                   internal use; for products sold outside, use\n"
+"                                   your own GS1 company prefix."
+msgstr ""
+"<b>EAN-13</b> — 13 raqam: 12 asosiy (prefiks + hisoblagich) va 1 nazorat "
+"raqami. Eng keng tarqalgan chakana shtrix-kod. Misol: prefiks "
+"<code>200</code> + hisoblagich <code>000000001</code> → asos "
+"<code>200000000001</code> → to'liq <code>2000000000015</code>. 20–29 "
+"prefikslarini GS1 ichki hisob uchun ajratgan; boshqa do'konlarda sotiladigan"
+" tovarlar uchun o'z GS1 prefiksingiz kerak."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"<b>EAN-8</b> — 8 digits: 7 body digits + 1 check\n"
+"                                   digit. Used on small products where EAN-13 does\n"
+"                                   not fit. Example: prefix <code>248</code> + counter\n"
+"                                   <code>0001</code> → <code>24800013</code>."
+msgstr ""
+"<b>EAN-8</b> — 8 raqam: 7 asosiy + 1 nazorat raqami. EAN-13 sig'maydigan "
+"kichik tovarlar uchun. Misol: prefiks <code>248</code> + hisoblagich "
+"<code>0001</code> → <code>24800013</code>."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"<b>UPC-A</b> — 12 digits: 11 body digits + 1 check\n"
+"                                   digit. Standard in North America. Example: prefix\n"
+"                                   <code>036000</code> + counter <code>29145</code>\n"
+"                                   → <code>036000291452</code>."
+msgstr ""
+"<b>UPC-A</b> — 12 raqam: 11 asosiy + 1 nazorat raqami. Shimoliy Amerika "
+"standarti. Misol: prefiks <code>036000</code> + hisoblagich "
+"<code>29145</code> → <code>036000291452</code>."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__active
+msgid "Active"
+msgstr "Faol"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"All conditions below are optional and combined with AND.\n"
+"                                A rule with no condition is the global default (fallback).\n"
+"                                The most specific matching rule wins."
+msgstr ""
+"Quyidagi barcha shartlar ixtiyoriy va VA orqali birlashtiriladi. Shartsiz "
+"qoida — global standart. Eng aniq mos qoida g'olib bo'ladi."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Any category"
+msgstr "Istalgan kategoriya"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Any type"
+msgstr "Istalgan tur"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Applies To"
+msgstr "Qo'llaniladi"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Archived"
+msgstr "Arxivlangan"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Auto-generate Barcodes"
+msgstr "Shtrix-kodlarni avtomatik yaratish"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_company__barcode_auto_generate
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_config_settings__barcode_auto_generate
+msgid "Auto-generate barcodes on product creation"
+msgstr "Tovar yaratilganda shtrix-kodni avtomatik yaratish"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid ""
+"Automatically generate a barcode when a product is created, using the "
+"matching rule."
+msgstr ""
+"Tovar yaratilganda mos qoida bo'yicha shtrix-kodni avtomatik yaratish."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Barcode Generation"
+msgstr "Shtrix-kod yaratish"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_barcode_generation_rule
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Barcode Generation Rule"
+msgstr "Shtrix-kod yaratish qoidasi"
+
+#. module: product_barcode_generator
+#: model:ir.actions.act_window,name:product_barcode_generator.action_barcode_generation_rule
+#: model:ir.ui.menu,name:product_barcode_generator.menu_barcode_generation_rule
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_list
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Barcode Generation Rules"
+msgstr "Shtrix-kod yaratish qoidalari"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_product__barcode_rule_id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_template__barcode_rule_id
+msgid "Barcode Rule"
+msgstr "Shtrix-kod qoidasi"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid "Barcode Rule: %s"
+msgstr "Shtrix-kod qoidasi: %s"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Behaviour"
+msgstr "Xatti-harakat"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__product_type__combo
+msgid "Combo"
+msgstr "Kombo"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_res_company
+msgid "Companies"
+msgstr "Kompaniyalar"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_res_config_settings
+msgid "Config Settings"
+msgstr "Sozlamalar"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Configuration"
+msgstr "Sozlash"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Configure Rules"
+msgstr "Qoidalarni sozlash"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__counter_padding
+msgid "Counter Length"
+msgstr "Hisoblagich uzunligi"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__sequence_id
+msgid "Counter Sequence"
+msgstr "Hisoblagich ketma-ketligi"
+
+#. module: product_barcode_generator
+#: model_terms:ir.actions.act_window,help:product_barcode_generator.action_barcode_generation_rule
+msgid "Create your first barcode rule"
+msgstr "Birinchi shtrix-kod qoidangizni yarating"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__create_uid
+msgid "Created by"
+msgstr "Yaratgan"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__create_date
+msgid "Created on"
+msgstr "Yaratilgan sana"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__custom_template
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__standard__custom
+msgid "Custom Template"
+msgstr "Maxsus shablon"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Define how barcodes are generated per category, type or globally."
+msgstr ""
+"Shtrix-kodlar qanday yaratilishini belgilang: kategoriya, tur yoki umumiy."
+
+#. module: product_barcode_generator
+#: model_terms:ir.actions.act_window,help:product_barcode_generator.action_barcode_generation_rule
+msgid ""
+"Define how product barcodes are generated: standard, prefix,\n"
+"               counter and the conditions under which the rule applies."
+msgstr ""
+"Tovar shtrix-kodlari qanday yaratilishini belgilang: standart, prefiks, "
+"hisoblagich va qoida shartlari."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__display_name
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_product__display_name
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_template__display_name
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_company__display_name
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Ko'rsatiladigan nom"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__standard__ean13
+msgid "EAN-13"
+msgstr "EAN-13"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__standard__ean8
+msgid "EAN-8"
+msgstr "EAN-8"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__sequence_id
+msgid ""
+"Each rule uses its own sequence. Created automatically if left empty when "
+"the rule is saved."
+msgstr ""
+"Har bir qoidaning o'z ketma-ketligi bor. Bo'sh qolsa, saqlashda avtomatik "
+"yaratiladi."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Encoding"
+msgstr "Kodlash"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_product.py:0
+msgid "Every selected product already has a barcode."
+msgstr "Tanlangan barcha tovarlarda shtrix-kod bor."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__prefix
+msgid ""
+"Fixed leading digits: 200 for internal use, or your GS1 company prefix. For "
+"standard encodings the prefix plus the counter must fit the body length "
+"(total length minus the check digit)."
+msgstr ""
+"Doimiy boshlang'ich raqamlar: ichki hisob uchun 200 yoki GS1 kompaniya "
+"prefiksingiz. Standart kodlashlarda prefiks va hisoblagich asosiy uzunlikni "
+"to'ldirishi kerak (umumiy uzunlik minus nazorat raqami)."
+
+#. module: product_barcode_generator
+#. odoo-javascript
+#: code:addons/product_barcode_generator/static/src/xml/barcode_generate_field.xml:0
+msgid "Generate"
+msgstr "Yaratish"
+
+#. module: product_barcode_generator
+#: model:ir.actions.server,name:product_barcode_generator.action_generate_barcode_template
+#: model:ir.actions.server,name:product_barcode_generator.action_generate_barcode_variant
+msgid "Generate Barcodes"
+msgstr "Shtrix-kodlarni yaratish"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Global Default"
+msgstr "Global standart"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__is_global_fallback
+msgid "Global Fallback"
+msgstr "Global zaxira"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__product_type__consu
+msgid "Goods"
+msgstr "Tovarlar"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_product__id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_template__id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_company__id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__on_existing_barcode
+msgid "If Barcode Exists"
+msgstr "Shtrix-kod mavjud bo'lsa"
+
+#. module: product_barcode_generator
+#: model:barcode.generation.rule,name:product_barcode_generator.rule_default_ean13
+msgid "Internal EAN-13 (200)"
+msgstr "Ichki EAN-13 (200)"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__write_uid
+msgid "Last Updated by"
+msgstr "Oxirgi o'zgartirgan"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__write_date
+msgid "Last Updated on"
+msgstr "Oxirgi o'zgartirilgan sana"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__priority
+msgid ""
+"Lower value = higher priority when several rules are equally specific. "
+"Specificity (number of matched conditions) is considered first, then this "
+"priority."
+msgstr ""
+"Kichik qiymat = yuqori ustuvorlik, bir nechta qoida bir xil aniq bo'lsa. "
+"Avval aniqlik (mos shartlar soni), keyin shu ustuvorlik hisobga olinadi."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__name
+msgid "Name"
+msgstr "Nomi"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_list
+msgid "Next #"
+msgstr "Keyingi №"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__rule_count_info
+msgid "Next Number"
+msgstr "Keyingi raqam"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_product.py:0
+msgid ""
+"No barcode generation rule matches product '%s'. Configure a rule in "
+"Inventory > Configuration > Barcode Generation Rules."
+msgstr ""
+"«%s» tovariga mos shtrix-kod qoidasi yo'q. Ombor > Sozlash > Shtrix-kod "
+"yaratish qoidalari bo'limida qoida sozlang."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_template.py:0
+msgid "Non-standard barcode prefix"
+msgstr "Nostandart shtrix-kod prefiksi"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__counter_padding
+msgid "Number of digits reserved for the counter (zero-padded)."
+msgstr "Hisoblagich uchun raqamlar soni (nollar bilan to'ldiriladi)."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_product_product__barcode_rule_id
+#: model:ir.model.fields,help:product_barcode_generator.field_product_template__barcode_rule_id
+msgid ""
+"Optional. Force a specific barcode generation rule for this product and its "
+"variants. If empty, the matching rule is resolved automatically from "
+"category / type / global rules."
+msgstr ""
+"Ixtiyoriy. Ushbu tovar va uning variantlari uchun aniq qoida belgilash. "
+"Bo'sh bo'lsa, qoida kategoriya, tur yoki global qoidadan avtomatik "
+"tanlanadi."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__product_type
+msgid ""
+"Optional. If set, the rule applies only to this product type. Leave empty to"
+" match any type."
+msgstr ""
+"Ixtiyoriy. Belgilansa, qoida faqat shu tovar turiga qo'llanadi. Bo'sh — "
+"istalgan tur."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__category_ids
+msgid ""
+"Optional. If set, the rule applies to these categories and their children. "
+"Leave empty to match any category."
+msgstr ""
+"Ixtiyoriy. Belgilansa, qoida shu kategoriyalar va ularning ichki "
+"kategoriyalariga qo'llanadi. Bo'sh — istalgan kategoriya."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__on_existing_barcode__overwrite
+msgid "Overwrite"
+msgstr "Qayta yozish"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__prefix
+msgid "Prefix"
+msgstr "Prefiks"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__priority
+msgid "Priority"
+msgstr "Ustuvorlik"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_product_template
+msgid "Product"
+msgstr "Tovar"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__category_ids
+msgid "Product Categories"
+msgstr "Tovar kategoriyalari"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__product_type
+msgid "Product Type"
+msgstr "Tovar turi"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_product_product
+msgid "Product Variant"
+msgstr "Tovar varianti"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid ""
+"Rule '%(rule)s': the next %(count)s numbers are all used already. Check the "
+"rule's prefix and counter."
+msgstr ""
+"«%(rule)s» qoidasi: keyingi %(count)s raqam band. Qoidaning prefiksi va "
+"hisoblagichini tekshiring."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid ""
+"Rule '%s' (%s): prefix length (%d) + counter length (%d) must equal %d (the "
+"body length before the check digit)."
+msgstr ""
+"«%s» qoidasi (%s): prefiks uzunligi (%d) + hisoblagich uzunligi (%d) %d ga "
+"teng bo'lishi kerak (nazorat raqamigacha uzunlik)."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid "Rule '%s': a custom template is required for the Custom standard."
+msgstr "«%s» qoidasi: «Maxsus shablon» standarti uchun shablon kerak."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid ""
+"Rule '%s': could not obtain the next number from its sequence. Please check "
+"the rule's Counter Sequence."
+msgstr ""
+"«%s» qoidasi: ketma-ketlikdan keyingi raqamni olib bo'lmadi. Hisoblagich "
+"ketma-ketligini tekshiring."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid ""
+"Rule '%s': generated body '%s' has %d digits, expected %d. Check the prefix "
+"and counter length, or the counter may be exhausted."
+msgstr ""
+"«%s» qoidasi: «%s» asosida %d raqam, %d kutilgan edi. Prefiks va hisoblagich"
+" uzunligini tekshiring yoki hisoblagich tugagan."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid "Rule '%s': prefix must contain digits only."
+msgstr "«%s» qoidasi: prefiks faqat raqamlardan iborat bo'lishi kerak."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__product_type__service
+msgid "Service"
+msgstr "Xizmat"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__on_existing_barcode__skip
+msgid "Skip (keep existing)"
+msgstr "O'tkazib yuborish (saqlash)"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__standard
+msgid "Standard"
+msgstr "Standart"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__standard_help
+msgid "Standard Info"
+msgstr "Standart haqida"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Standards Help"
+msgstr "Standartlar bo'yicha yordam"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Supported barcode standards"
+msgstr "Qo'llab-quvvatlanadigan shtrix-kod standartlari"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__custom_template
+msgid ""
+"Template for the 'Custom' standard. Placeholders: {prefix}, {seq} (zero-"
+"padded counter), {categ} (category id). No check digit is added for custom "
+"templates."
+msgstr ""
+"«Maxsus» standart uchun shablon. O'rinbosarlar: {prefix}, {seq} (nollar "
+"bilan hisoblagich), {categ} (kategoriya id). Nazorat raqami qo'shilmaydi."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"The check digit for EAN-13,\n"
+"                                   EAN-8 and UPC-A is always computed automatically\n"
+"                                   using the GS1 modulo-10 algorithm — you only\n"
+"                                   configure the prefix and counter length."
+msgstr ""
+"EAN-13, EAN-8 va UPC-A nazorat raqami har doim GS1 modul-10 algoritmi "
+"bo'yicha avtomatik hisoblanadi — siz faqat prefiks va hisoblagich uzunligini"
+" belgilaysiz."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_template.py:0
+msgid ""
+"The entered barcode does not start with the prefix '%s' expected by rule "
+"'%s'. Make sure this is intentional."
+msgstr ""
+"Kiritilgan shtrix-kod «%s» prefiksi bilan boshlanmaydi, «%s» qoidasi uni "
+"kutadi. Bu ataylab qilinganiga ishonch hosil qiling."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__is_global_fallback
+msgid "True when no condition is set: the rule is the global default."
+msgstr "Shart belgilanmagan bo'lsa rost: qoida global standart."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__standard__upca
+msgid "UPC-A"
+msgstr "UPC-A"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "e.g. 200"
+msgstr "masalan, 200"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "e.g. Default EAN-13"
+msgstr "masalan, Asosiy EAN-13"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "{prefix}{seq}"
+msgstr "{prefix}{seq}"

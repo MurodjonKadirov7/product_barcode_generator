@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        Studio-friendly approach:
+        We do NOT replace or restructure the barcode field. We only set the
+        widget attribute on the existing field, so the field stays native and
+        movable in Odoo Studio; the inline "Generate" button is rendered by the
+        widget itself and therefore travels with the field wherever it is moved.
+
+        The barcode field lives in product_template_only_form_view
+        (product.template.product.form).
+    -->
+    <record id="product_template_form_view_barcode_gen" model="ir.ui.view">
+        <field name="name">product.template.form.barcode.generator</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_only_form_view"/>
+        <field name="arch" type="xml">
+            <field name="barcode" position="attributes">
+                <attribute name="widget">barcode_generate</attribute>
+            </field>
+
+            <!-- Optional manual rule selector, right after the barcode field. -->
+            <field name="barcode" position="after">
+                <field name="barcode_rule_id"
+                    groups="base.group_system"
+                    options="{'no_create': True}"
+                    invisible="type in ['service', 'combo']"/>
+            </field>
+        </field>
+    </record>
+
+    <!-- The same Generate button on the variant forms. -->
+    <record id="product_normal_form_view_barcode_gen" model="ir.ui.view">
+        <field name="name">product.product.form.barcode.generator</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="product.product_normal_form_view"/>
+        <field name="arch" type="xml">
+            <field name="barcode" position="attributes">
+                <attribute name="widget">barcode_generate</attribute>
+            </field>
+        </field>
+    </record>
+
+    <record id="product_variant_easy_edit_view_barcode_gen" model="ir.ui.view">
+        <field name="name">product.product.variant.form.barcode.generator</field>
+        <field name="model">product.product</field>
+        <field name="inherit_id" ref="product.product_variant_easy_edit_view"/>
+        <field name="arch" type="xml">
+            <field name="barcode" position="attributes">
+                <attribute name="widget">barcode_generate</attribute>
+            </field>
+        </field>
+    </record>
+
+    <!-- Actions menu: generate for many products at once, variants included. -->
+    <record id="action_generate_barcode_template" model="ir.actions.server">
+        <field name="name">Generate Barcodes</field>
+        <field name="model_id" ref="product.model_product_template"/>
+        <field name="binding_model_id" ref="product.model_product_template"/>
+        <field name="binding_view_types">list,kanban,form</field>
+        <field name="state">code</field>
+        <field name="code">
+if records:
+    action = records.action_generate_barcode()
+        </field>
+    </record>
+
+    <record id="action_generate_barcode_variant" model="ir.actions.server">
+        <field name="name">Generate Barcodes</field>
+        <field name="model_id" ref="product.model_product_product"/>
+        <field name="binding_model_id" ref="product.model_product_product"/>
+        <field name="binding_view_types">list,kanban,form</field>
+        <field name="state">code</field>
+        <field name="code">
+if records:
+    action = records.action_generate_barcode()
+        </field>
+    </record>
+</odoo>

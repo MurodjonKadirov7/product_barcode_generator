@@ -1,0 +1,562 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* product_barcode_generator
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 12:34+0000\n"
+"PO-Revision-Date: 2026-11-18 12:34+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_product.py:0
+msgid "%s barcode(s) generated."
+msgstr "已生成 %s 个条码。"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid "(sequence not created yet)"
+msgstr "（尚未创建序列）"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"<b>Custom Template</b> — free format with\n"
+"                                   placeholders <code>{prefix}</code>,\n"
+"                                   <code>{seq}</code>, <code>{categ}</code>. No check\n"
+"                                   digit is added; use it for internal codes that do\n"
+"                                   not follow a GS1 standard."
+msgstr ""
+"<b>自定义模板</b> — 自由格式，可用占位符 "
+"<code>{prefix}</code>、<code>{seq}</code>、<code>{categ}</code>。不添加校验位；用于不遵循 "
+"GS1 标准的内部编码。"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"<b>EAN-13</b> — 13 digits: 12 body digits\n"
+"                                   (prefix + counter) followed by 1 check digit.\n"
+"                                   Most common retail barcode worldwide.\n"
+"                                   Example: prefix <code>200</code> + counter\n"
+"                                   <code>000000001</code> → body <code>200000000001</code>\n"
+"                                   → full <code>2000000000015</code>.\n"
+"                                   Prefixes 20–29 are reserved by GS1 for\n"
+"                                   internal use; for products sold outside, use\n"
+"                                   your own GS1 company prefix."
+msgstr ""
+"<b>EAN-13</b> — 13 位：12 位主体（前缀 + 计数器）加 1 位校验位。全球最常用的零售条码。示例：前缀 "
+"<code>200</code> + 计数器 <code>000000001</code> → 主体 <code>200000000001</code>"
+" → 完整 <code>2000000000015</code>。GS1 将前缀 20–29 保留给内部使用；对外销售的产品请使用您自己的 GS1 "
+"厂商前缀。"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"<b>EAN-8</b> — 8 digits: 7 body digits + 1 check\n"
+"                                   digit. Used on small products where EAN-13 does\n"
+"                                   not fit. Example: prefix <code>248</code> + counter\n"
+"                                   <code>0001</code> → <code>24800013</code>."
+msgstr ""
+"<b>EAN-8</b> — 8 位：7 位主体 + 1 位校验位。用于放不下 EAN-13 的小商品。示例：前缀 <code>248</code> +"
+" 计数器 <code>0001</code> → <code>24800013</code>。"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"<b>UPC-A</b> — 12 digits: 11 body digits + 1 check\n"
+"                                   digit. Standard in North America. Example: prefix\n"
+"                                   <code>036000</code> + counter <code>29145</code>\n"
+"                                   → <code>036000291452</code>."
+msgstr ""
+"<b>UPC-A</b> — 12 位：11 位主体 + 1 位校验位。北美标准。示例：前缀 <code>036000</code> + 计数器 "
+"<code>29145</code> → <code>036000291452</code>。"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__active
+msgid "Active"
+msgstr "有效"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"All conditions below are optional and combined with AND.\n"
+"                                A rule with no condition is the global default (fallback).\n"
+"                                The most specific matching rule wins."
+msgstr "以下条件均为可选，并以“与”组合。没有条件的规则为全局默认规则。最具体的匹配规则优先。"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Any category"
+msgstr "任意类别"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Any type"
+msgstr "任意类型"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Applies To"
+msgstr "适用于"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Archived"
+msgstr "已归档"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Auto-generate Barcodes"
+msgstr "自动生成条码"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_company__barcode_auto_generate
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_config_settings__barcode_auto_generate
+msgid "Auto-generate barcodes on product creation"
+msgstr "创建产品时自动生成条码"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid ""
+"Automatically generate a barcode when a product is created, using the "
+"matching rule."
+msgstr "创建产品时按匹配规则自动生成条码。"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Barcode Generation"
+msgstr "条码生成"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_barcode_generation_rule
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Barcode Generation Rule"
+msgstr "条码生成规则"
+
+#. module: product_barcode_generator
+#: model:ir.actions.act_window,name:product_barcode_generator.action_barcode_generation_rule
+#: model:ir.ui.menu,name:product_barcode_generator.menu_barcode_generation_rule
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_list
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Barcode Generation Rules"
+msgstr "条码生成规则"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_product__barcode_rule_id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_template__barcode_rule_id
+msgid "Barcode Rule"
+msgstr "条码规则"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid "Barcode Rule: %s"
+msgstr "条码规则：%s"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Behaviour"
+msgstr "行为"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__product_type__combo
+msgid "Combo"
+msgstr "组合"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_res_company
+msgid "Companies"
+msgstr "公司"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_res_config_settings
+msgid "Config Settings"
+msgstr "配置设置"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Configuration"
+msgstr "配置"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Configure Rules"
+msgstr "配置规则"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__counter_padding
+msgid "Counter Length"
+msgstr "计数器长度"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__sequence_id
+msgid "Counter Sequence"
+msgstr "计数器序列"
+
+#. module: product_barcode_generator
+#: model_terms:ir.actions.act_window,help:product_barcode_generator.action_barcode_generation_rule
+msgid "Create your first barcode rule"
+msgstr "创建您的第一条条码规则"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__create_uid
+msgid "Created by"
+msgstr "创建人"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__create_date
+msgid "Created on"
+msgstr "创建时间"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__custom_template
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__standard__custom
+msgid "Custom Template"
+msgstr "自定义模板"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Define how barcodes are generated per category, type or globally."
+msgstr "定义按类别、类型或全局生成条码的方式。"
+
+#. module: product_barcode_generator
+#: model_terms:ir.actions.act_window,help:product_barcode_generator.action_barcode_generation_rule
+msgid ""
+"Define how product barcodes are generated: standard, prefix,\n"
+"               counter and the conditions under which the rule applies."
+msgstr "定义产品条码的生成方式：标准、前缀、计数器以及规则的适用条件。"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__display_name
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_product__display_name
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_template__display_name
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_company__display_name
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "显示名称"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__standard__ean13
+msgid "EAN-13"
+msgstr "EAN-13"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__standard__ean8
+msgid "EAN-8"
+msgstr "EAN-8"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__sequence_id
+msgid ""
+"Each rule uses its own sequence. Created automatically if left empty when "
+"the rule is saved."
+msgstr "每条规则使用自己的序列。留空时保存规则会自动创建。"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Encoding"
+msgstr "编码"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_product.py:0
+msgid "Every selected product already has a barcode."
+msgstr "所选产品都已有条码。"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__prefix
+msgid ""
+"Fixed leading digits: 200 for internal use, or your GS1 company prefix. For "
+"standard encodings the prefix plus the counter must fit the body length "
+"(total length minus the check digit)."
+msgstr "固定的前导数字：内部使用填 200，或填您的 GS1 厂商前缀。标准编码下，前缀与计数器合计须等于主体长度（总长度减去校验位）。"
+
+#. module: product_barcode_generator
+#. odoo-javascript
+#: code:addons/product_barcode_generator/static/src/xml/barcode_generate_field.xml:0
+msgid "Generate"
+msgstr "生成"
+
+#. module: product_barcode_generator
+#: model:ir.actions.server,name:product_barcode_generator.action_generate_barcode_template
+#: model:ir.actions.server,name:product_barcode_generator.action_generate_barcode_variant
+msgid "Generate Barcodes"
+msgstr "生成条码"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Global Default"
+msgstr "全局默认"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__is_global_fallback
+msgid "Global Fallback"
+msgstr "全局后备"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__product_type__consu
+msgid "Goods"
+msgstr "商品"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_product__id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_template__id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_company__id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__on_existing_barcode
+msgid "If Barcode Exists"
+msgstr "已有条码时"
+
+#. module: product_barcode_generator
+#: model:barcode.generation.rule,name:product_barcode_generator.rule_default_ean13
+msgid "Internal EAN-13 (200)"
+msgstr "内部 EAN-13（200）"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__write_uid
+msgid "Last Updated by"
+msgstr "最后更新人"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__write_date
+msgid "Last Updated on"
+msgstr "最后更新时间"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__priority
+msgid ""
+"Lower value = higher priority when several rules are equally specific. "
+"Specificity (number of matched conditions) is considered first, then this "
+"priority."
+msgstr "当多条规则同样具体时，数值越小优先级越高。先比较具体程度（匹配条件数），再比较该优先级。"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__name
+msgid "Name"
+msgstr "名称"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_list
+msgid "Next #"
+msgstr "下一号"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__rule_count_info
+msgid "Next Number"
+msgstr "下一号码"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_product.py:0
+msgid ""
+"No barcode generation rule matches product '%s'. Configure a rule in "
+"Inventory > Configuration > Barcode Generation Rules."
+msgstr "没有条码规则匹配产品“%s”。请在 库存 > 配置 > 条码生成规则 中设置规则。"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_template.py:0
+msgid "Non-standard barcode prefix"
+msgstr "非标准条码前缀"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__counter_padding
+msgid "Number of digits reserved for the counter (zero-padded)."
+msgstr "计数器占用的位数（不足补零）。"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_product_product__barcode_rule_id
+#: model:ir.model.fields,help:product_barcode_generator.field_product_template__barcode_rule_id
+msgid ""
+"Optional. Force a specific barcode generation rule for this product and its "
+"variants. If empty, the matching rule is resolved automatically from "
+"category / type / global rules."
+msgstr "可选。为此产品及其变体强制指定条码规则。留空则按类别 / 类型 / 全局规则自动匹配。"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__product_type
+msgid ""
+"Optional. If set, the rule applies only to this product type. Leave empty to"
+" match any type."
+msgstr "可选。设置后规则只适用于该产品类型。留空匹配任意类型。"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__category_ids
+msgid ""
+"Optional. If set, the rule applies to these categories and their children. "
+"Leave empty to match any category."
+msgstr "可选。设置后规则适用于这些类别及其子类别。留空匹配任意类别。"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__on_existing_barcode__overwrite
+msgid "Overwrite"
+msgstr "覆盖"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__prefix
+msgid "Prefix"
+msgstr "前缀"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__priority
+msgid "Priority"
+msgstr "优先级"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_product_template
+msgid "Product"
+msgstr "产品"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__category_ids
+msgid "Product Categories"
+msgstr "产品类别"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__product_type
+msgid "Product Type"
+msgstr "产品类型"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_product_product
+msgid "Product Variant"
+msgstr "产品变体"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid ""
+"Rule '%(rule)s': the next %(count)s numbers are all used already. Check the "
+"rule's prefix and counter."
+msgstr "规则“%(rule)s”：接下来的 %(count)s 个号码都已被占用。请检查规则的前缀和计数器。"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid ""
+"Rule '%s' (%s): prefix length (%d) + counter length (%d) must equal %d (the "
+"body length before the check digit)."
+msgstr "规则“%s”（%s）：前缀长度（%d）+ 计数器长度（%d）必须等于 %d（校验位之前的长度）。"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid "Rule '%s': a custom template is required for the Custom standard."
+msgstr "规则“%s”：自定义标准需要填写模板。"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid ""
+"Rule '%s': could not obtain the next number from its sequence. Please check "
+"the rule's Counter Sequence."
+msgstr "规则“%s”：无法从其序列获取下一个号码。请检查规则的计数器序列。"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid ""
+"Rule '%s': generated body '%s' has %d digits, expected %d. Check the prefix "
+"and counter length, or the counter may be exhausted."
+msgstr "规则“%s”：主体“%s”有 %d 位，应为 %d 位。请检查前缀和计数器长度，或计数器已用尽。"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid "Rule '%s': prefix must contain digits only."
+msgstr "规则“%s”：前缀只能包含数字。"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__product_type__service
+msgid "Service"
+msgstr "服务"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__on_existing_barcode__skip
+msgid "Skip (keep existing)"
+msgstr "跳过（保留现有）"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__standard
+msgid "Standard"
+msgstr "标准"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__standard_help
+msgid "Standard Info"
+msgstr "标准说明"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Standards Help"
+msgstr "标准帮助"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Supported barcode standards"
+msgstr "支持的条码标准"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__custom_template
+msgid ""
+"Template for the 'Custom' standard. Placeholders: {prefix}, {seq} (zero-"
+"padded counter), {categ} (category id). No check digit is added for custom "
+"templates."
+msgstr "“自定义”标准的模板。占位符：{prefix}、{seq}（补零计数器）、{categ}（类别 ID）。不添加校验位。"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"The check digit for EAN-13,\n"
+"                                   EAN-8 and UPC-A is always computed automatically\n"
+"                                   using the GS1 modulo-10 algorithm — you only\n"
+"                                   configure the prefix and counter length."
+msgstr "EAN-13、EAN-8 和 UPC-A 的校验位始终按 GS1 模 10 算法自动计算 — 您只需设置前缀和计数器长度。"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_template.py:0
+msgid ""
+"The entered barcode does not start with the prefix '%s' expected by rule "
+"'%s'. Make sure this is intentional."
+msgstr "输入的条码不是以前缀“%s”开头（规则“%s”要求该前缀）。请确认这是有意为之。"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__is_global_fallback
+msgid "True when no condition is set: the rule is the global default."
+msgstr "未设置任何条件时为真：该规则为全局默认规则。"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__standard__upca
+msgid "UPC-A"
+msgstr "UPC-A"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "e.g. 200"
+msgstr "例如 200"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "e.g. Default EAN-13"
+msgstr "例如 默认 EAN-13"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "{prefix}{seq}"
+msgstr "{prefix}{seq}"

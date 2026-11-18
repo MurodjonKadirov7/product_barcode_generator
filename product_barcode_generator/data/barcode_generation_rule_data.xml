@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data noupdate="1">
+        <!--
+            Default global EAN-13 rule for internal use. GS1 reserves the
+            prefixes 20-29 for in-store numbering, so these barcodes never
+            collide with a manufacturer's. Body = prefix "200" (3) + counter (9)
+            = 12 digits, plus the computed check digit = 13. Replace the prefix
+            with your own GS1 company prefix for products sold outside.
+        -->
+        <record id="seq_default_ean13" model="ir.sequence">
+            <field name="name">Barcode Rule: Internal EAN-13 (200)</field>
+            <field name="code">barcode.generation.rule.default_ean13</field>
+            <field name="implementation">standard</field>
+            <field name="padding">9</field>
+            <field name="number_increment">1</field>
+            <field name="number_next">1</field>
+            <field name="company_id" eval="False"/>
+        </record>
+
+        <record id="rule_default_ean13" model="barcode.generation.rule">
+            <field name="name">Internal EAN-13 (200)</field>
+            <field name="standard">ean13</field>
+            <field name="prefix">200</field>
+            <field name="counter_padding">9</field>
+            <field name="on_existing_barcode">skip</field>
+            <field name="priority">100</field>
+            <field name="sequence_id" ref="seq_default_ean13"/>
+        </record>
+    </data>
+</odoo>

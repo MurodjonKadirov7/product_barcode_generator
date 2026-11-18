@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_barcode_gen" model="ir.ui.view">
+        <field name="name">res.config.settings.form.barcode.generator</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="stock.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@id='schedule_info']" position="after">
+                <block title="Barcode Generation" id="barcode_generation_block">
+                    <setting id="barcode_auto_generate_setting"
+                             string="Auto-generate Barcodes"
+                             help="Automatically generate a barcode when a product is created, using the matching rule.">
+                        <field name="barcode_auto_generate"/>
+                    </setting>
+                    <setting id="barcode_rules_setting"
+                             string="Barcode Generation Rules"
+                             help="Define how barcodes are generated per category, type or globally.">
+                        <button name="%(action_barcode_generation_rule)d"
+                                type="action"
+                                string="Configure Rules"
+                                class="btn-link"
+                                icon="fa-arrow-right"/>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

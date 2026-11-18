@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        Add the rules menu under Inventory > Configuration.
+        Parent: stock.menu_stock_config_settings (the Configuration menu).
+    -->
+    <menuitem id="menu_barcode_generation_rule"
+              name="Barcode Generation Rules"
+              parent="stock.menu_stock_config_settings"
+              action="action_barcode_generation_rule"
+              groups="base.group_system"
+              sequence="90"/>
+</odoo>

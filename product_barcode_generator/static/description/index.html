@@ -1,0 +1,128 @@
+<!-- Product Barcode Generator &mdash; static/description/index.html
+     apps.odoo.com strips <style> blocks and may filter inline CSS, so layout
+     uses Bootstrap classes and colours only use whitelisted properties. -->
+<section class="container" style="font-family:Roboto,'Segoe UI',Arial,sans-serif;color:#1f2937;max-width:1100px;margin:0 auto;">
+
+  <!-- HERO -->
+  <div class="text-center" style="padding:48px 16px 32px;background-color:#714B67;background-image:linear-gradient(135deg,#714B67 0%,#8f6a86 100%);border-radius:14px;color:#ffffff;">
+    <h1 style="font-size:40px;font-weight:700;margin:0 0 8px;color:#ffffff;">Product Barcode Generator</h1>
+    <p style="font-size:22px;margin:0 0 16px;color:#ffffff;">Every new product and variant gets a valid barcode.</p>
+    <p style="font-size:16px;max-width:720px;margin:0 auto 24px;color:#f3e8f0;">
+      EAN-13, EAN-8 and UPC-A with the check digit computed for you, numbered by rules you set
+      &mdash; per category, per product type or one rule for everything.
+    </p>
+    <div>
+      <span class="d-inline-block" style="background-color:#8a6581;color:#ffffff;padding:6px 12px;margin:4px;border-radius:20px;font-size:13px;">Odoo 19</span>
+      <span class="d-inline-block" style="background-color:#8a6581;color:#ffffff;padding:6px 12px;margin:4px;border-radius:20px;font-size:13px;">Community &amp; Enterprise</span>
+      <span class="d-inline-block" style="background-color:#8a6581;color:#ffffff;padding:6px 12px;margin:4px;border-radius:20px;font-size:13px;">EAN-13 &middot; EAN-8 &middot; UPC-A</span>
+      <span class="d-inline-block" style="background-color:#8a6581;color:#ffffff;padding:6px 12px;margin:4px;border-radius:20px;font-size:13px;">Variants</span>
+      <span class="d-inline-block" style="background-color:#8a6581;color:#ffffff;padding:6px 12px;margin:4px;border-radius:20px;font-size:13px;">No duplicates</span>
+      <span class="d-inline-block" style="background-color:#8a6581;color:#ffffff;padding:6px 12px;margin:4px;border-radius:20px;font-size:13px;">12 languages</span>
+    </div>
+  </div>
+
+  <!-- PROBLEM / SOLUTION -->
+  <h2 class="text-center" style="font-size:28px;margin:48px 0 24px;color:#714B67;">Stop inventing barcodes by hand</h2>
+  <div class="row">
+    <div class="col-md-6" style="margin-bottom:20px;">
+      <div class="h-100" style="background-color:#fdf2f2;border:1px solid #f5c2c2;border-radius:12px;padding:24px;">
+        <h3 style="margin:0 0 12px;color:#b42318;font-size:18px;">Without this module</h3>
+        <ul style="margin:0;padding-left:20px;line-height:1.8;">
+          <li>Barcodes are typed by hand, or forgotten</li>
+          <li>Check digits are wrong and scanners refuse the label</li>
+          <li>Two products end up with the same number</li>
+          <li>Every variant of a product needs its own code, one by one</li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-6" style="margin-bottom:20px;">
+      <div class="h-100" style="background-color:#f0fdf4;border:1px solid #b7e4c7;border-radius:12px;padding:24px;">
+        <h3 style="margin:0 0 12px;color:#067647;font-size:18px;">With Product Barcode Generator</h3>
+        <ul style="margin:0;padding-left:20px;line-height:1.8;">
+          <li>A barcode is generated the moment a product is created</li>
+          <li>Check digits follow the GS1 standard</li>
+          <li>Numbers already in use are skipped</li>
+          <li>Each variant gets its own code, also variants added later</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- STANDARDS -->
+  <h2 class="text-center" style="font-size:28px;margin:28px 0 8px;color:#714B67;">Four formats</h2>
+  <p class="text-center" style="max-width:680px;margin:0 auto 24px;font-size:16px;color:#4b5563;">You set the prefix and the counter length; the check digit is added.</p>
+  <div class="row">
+    <div class="col-md-6 col-lg-3" style="margin-bottom:20px;"><div class="h-100 text-center" style="border:1px solid #e5e7eb;border-radius:12px;padding:20px;"><h4 style="margin:0 0 8px;font-size:17px;">EAN-13</h4><p style="margin:0;color:#4b5563;">13 digits. The retail standard worldwide.</p></div></div>
+    <div class="col-md-6 col-lg-3" style="margin-bottom:20px;"><div class="h-100 text-center" style="border:1px solid #e5e7eb;border-radius:12px;padding:20px;"><h4 style="margin:0 0 8px;font-size:17px;">EAN-8</h4><p style="margin:0;color:#4b5563;">8 digits, for small packages.</p></div></div>
+    <div class="col-md-6 col-lg-3" style="margin-bottom:20px;"><div class="h-100 text-center" style="border:1px solid #e5e7eb;border-radius:12px;padding:20px;"><h4 style="margin:0 0 8px;font-size:17px;">UPC-A</h4><p style="margin:0;color:#4b5563;">12 digits, the North American standard.</p></div></div>
+    <div class="col-md-6 col-lg-3" style="margin-bottom:20px;"><div class="h-100 text-center" style="border:1px solid #e5e7eb;border-radius:12px;padding:20px;"><h4 style="margin:0 0 8px;font-size:17px;">Custom</h4><p style="margin:0;color:#4b5563;">Your own template with prefix, counter and category.</p></div></div>
+  </div>
+
+  <!-- FEATURES -->
+  <h2 class="text-center" style="font-size:28px;margin:28px 0 8px;color:#714B67;">Rules, not guesswork</h2>
+  <p class="text-center" style="margin:0 0 24px;color:#4b5563;">The most specific matching rule numbers the product.</p>
+  <div class="row">
+    <div class="col-md-6 col-lg-4" style="margin-bottom:16px;"><div class="h-100" style="background-color:#f9fafb;border-radius:10px;padding:16px;"><b>&#x1F3F7;&#xFE0F; By category</b><br/><span style="color:#4b5563;">A rule for a category also covers its sub-categories.</span></div></div>
+    <div class="col-md-6 col-lg-4" style="margin-bottom:16px;"><div class="h-100" style="background-color:#f9fafb;border-radius:10px;padding:16px;"><b>&#x1F4E6; By product type</b><br/><span style="color:#4b5563;">Different numbering for goods, services or combos.</span></div></div>
+    <div class="col-md-6 col-lg-4" style="margin-bottom:16px;"><div class="h-100" style="background-color:#f9fafb;border-radius:10px;padding:16px;"><b>&#x1F310; One global rule</b><br/><span style="color:#4b5563;">A rule without conditions numbers everything else.</span></div></div>
+    <div class="col-md-6 col-lg-4" style="margin-bottom:16px;"><div class="h-100" style="background-color:#f9fafb;border-radius:10px;padding:16px;"><b>&#x1F4CC; Per product</b><br/><span style="color:#4b5563;">Pick a rule on a product to override everything.</span></div></div>
+    <div class="col-md-6 col-lg-4" style="margin-bottom:16px;"><div class="h-100" style="background-color:#f9fafb;border-radius:10px;padding:16px;"><b>&#x26A1; Generate button</b><br/><span style="color:#4b5563;">Right next to the barcode field, and Generate Barcodes in the Actions menu for many products at once.</span></div></div>
+    <div class="col-md-6 col-lg-4" style="margin-bottom:16px;"><div class="h-100" style="background-color:#f9fafb;border-radius:10px;padding:16px;"><b>&#x1F6AB; No duplicates</b><br/><span style="color:#4b5563;">Numbers used by a product or a packaging are skipped.</span></div></div>
+    <div class="col-md-6 col-lg-4" style="margin-bottom:16px;"><div class="h-100" style="background-color:#f9fafb;border-radius:10px;padding:16px;"><b>&#x1F512; Keep or overwrite</b><br/><span style="color:#4b5563;">Existing barcodes are kept, unless the rule says to overwrite them.</span></div></div>
+    <div class="col-md-6 col-lg-4" style="margin-bottom:16px;"><div class="h-100" style="background-color:#f9fafb;border-radius:10px;padding:16px;"><b>&#x2699;&#xFE0F; On or off</b><br/><span style="color:#4b5563;">Automatic generation can be switched off per company in Inventory settings.</span></div></div>
+    <div class="col-md-6 col-lg-4" style="margin-bottom:16px;"><div class="h-100" style="background-color:#f9fafb;border-radius:10px;padding:16px;"><b>&#x1F310; 12 languages</b><br/><span style="color:#4b5563;">EN, RU, UZ, DE, ES, FR, IT, PT-BR, TR, PL, AR, ZH.</span></div></div>
+  </div>
+
+  <!-- SCREENSHOTS -->
+  <h2 class="text-center" style="font-size:28px;margin:32px 0 24px;color:#714B67;">See it in action</h2>
+
+  <h3 style="font-size:20px;margin:0 0 6px;">A rule</h3>
+  <p style="margin:0 0 12px;color:#4b5563;">Standard, prefix, counter and the conditions, with a live example of the result.</p>
+  <img class="img-fluid" src="screenshot_1_rule.png" alt="Barcode generation rule" style="width:100%;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:32px;"/>
+
+  <h3 style="font-size:20px;margin:0 0 6px;">Your rules</h3>
+  <p style="margin:0 0 12px;color:#4b5563;">One per category or type, plus a global default; drag to set the priority.</p>
+  <img class="img-fluid" src="screenshot_2_rules.png" alt="Barcode generation rules" style="width:100%;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:32px;"/>
+
+  <h3 style="font-size:20px;margin:0 0 6px;">Generate on the product</h3>
+  <p style="margin:0 0 12px;color:#4b5563;">The Generate button sits next to the barcode field.</p>
+  <img class="img-fluid" src="screenshot_3_product.png" alt="Generate button on the product" style="width:100%;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:32px;"/>
+
+  <h3 style="font-size:20px;margin:0 0 6px;">Every variant numbered</h3>
+  <p style="margin:0 0 12px;color:#4b5563;">Each variant of a product gets a barcode of its own.</p>
+  <img class="img-fluid" src="screenshot_4_variants.png" alt="Variants with barcodes" style="width:100%;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:32px;"/>
+
+  <h3 style="font-size:20px;margin:0 0 6px;">Settings</h3>
+  <p style="margin:0 0 12px;color:#4b5563;">Automatic generation on or off, and a shortcut to the rules.</p>
+  <img class="img-fluid" src="screenshot_5_settings.png" alt="Settings" style="width:100%;border:1px solid #e5e7eb;border-radius:10px;margin-bottom:32px;"/>
+
+  <!-- HOW TO USE -->
+  <h2 class="text-center" style="font-size:28px;margin:16px 0 24px;color:#714B67;">How to use</h2>
+  <ol style="max-width:720px;margin:0 auto 32px;padding-left:20px;line-height:1.9;font-size:16px;">
+    <li>Install: a default rule <b>Internal EAN-13 (200)</b> is ready to use.</li>
+    <li>Optionally, in <b>Inventory &rsaquo; Configuration &rsaquo; Barcode Generation Rules</b>, put your GS1 company prefix or add rules per category.</li>
+    <li>Create products: barcodes appear by themselves.</li>
+    <li>For existing products, select them and use <b>Actions &rsaquo; Generate Barcodes</b>.</li>
+  </ol>
+
+  <!-- TECH SPEC -->
+  <h2 class="text-center" style="font-size:28px;margin:16px 0 24px;color:#714B67;">Technical specification</h2>
+  <div class="table-responsive">
+    <table class="table" style="width:100%;border-collapse:collapse;font-size:15px;">
+      <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:10px;font-weight:600;width:30%;">Odoo version</td><td style="padding:10px;">19.0, Community and Enterprise</td></tr>
+      <tr style="border-bottom:1px solid #e5e7eb;background-color:#f9fafb;"><td style="padding:10px;font-weight:600;">Depends</td><td style="padding:10px;">product, stock</td></tr>
+      <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:10px;font-weight:600;">Standards</td><td style="padding:10px;">EAN-13, EAN-8, UPC-A (GS1 modulo-10 check digit), custom template</td></tr>
+      <tr style="border-bottom:1px solid #e5e7eb;background-color:#f9fafb;"><td style="padding:10px;font-weight:600;">Default rule</td><td style="padding:10px;">EAN-13 with prefix 200 (GS1 range 20&ndash;29 is reserved for internal use)</td></tr>
+      <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:10px;font-weight:600;">Menu</td><td style="padding:10px;">Inventory &rsaquo; Configuration &rsaquo; Barcode Generation Rules</td></tr>
+      <tr style="border-bottom:1px solid #e5e7eb;background-color:#f9fafb;"><td style="padding:10px;font-weight:600;">Access</td><td style="padding:10px;">Rules: administrators. Generating: anyone who can edit the product.</td></tr>
+      <tr style="border-bottom:1px solid #e5e7eb;"><td style="padding:10px;font-weight:600;">Languages</td><td style="padding:10px;">English, Russian, Uzbek, German, Spanish, French, Italian, Portuguese (Brazil), Turkish, Polish, Arabic, Chinese (Simplified)</td></tr>
+      <tr style="background-color:#f9fafb;"><td style="padding:10px;font-weight:600;">License</td><td style="padding:10px;">OPL-1</td></tr>
+    </table>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="text-center" style="margin:40px 0 16px;color:#6b7280;font-size:14px;">
+    <b style="color:#714B67;">Product Barcode Generator</b> &middot; by <a href="https://todoo.uz" style="color:#714B67;">todoo.uz</a> &middot;
+    Support: <a href="mailto:info@todoo.uz" style="color:#714B67;">info@todoo.uz</a>
+  </div>
+</section>

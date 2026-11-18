@@ -1,0 +1,609 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* product_barcode_generator
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-18 12:34+0000\n"
+"PO-Revision-Date: 2026-11-18 12:34+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_product.py:0
+msgid "%s barcode(s) generated."
+msgstr "%s codice/i a barre generato/i."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid "(sequence not created yet)"
+msgstr "(sequenza non ancora creata)"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"<b>Custom Template</b> — free format with\n"
+"                                   placeholders <code>{prefix}</code>,\n"
+"                                   <code>{seq}</code>, <code>{categ}</code>. No check\n"
+"                                   digit is added; use it for internal codes that do\n"
+"                                   not follow a GS1 standard."
+msgstr ""
+"<b>Modello personalizzato</b> — formato libero con i segnaposto "
+"<code>{prefix}</code>, <code>{seq}</code>, <code>{categ}</code>. Nessuna "
+"cifra di controllo; per codici interni non GS1."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"<b>EAN-13</b> — 13 digits: 12 body digits\n"
+"                                   (prefix + counter) followed by 1 check digit.\n"
+"                                   Most common retail barcode worldwide.\n"
+"                                   Example: prefix <code>200</code> + counter\n"
+"                                   <code>000000001</code> → body <code>200000000001</code>\n"
+"                                   → full <code>2000000000015</code>.\n"
+"                                   Prefixes 20–29 are reserved by GS1 for\n"
+"                                   internal use; for products sold outside, use\n"
+"                                   your own GS1 company prefix."
+msgstr ""
+"<b>EAN-13</b> — 13 cifre: 12 cifre utili (prefisso + contatore) e 1 cifra di"
+" controllo. Il codice a barre retail più diffuso. Esempio: prefisso "
+"<code>200</code> + contatore <code>000000001</code> → corpo "
+"<code>200000000001</code> → completo <code>2000000000015</code>. I prefissi "
+"20–29 sono riservati da GS1 all'uso interno; per prodotti venduti altrove "
+"usa il tuo prefisso aziendale GS1."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"<b>EAN-8</b> — 8 digits: 7 body digits + 1 check\n"
+"                                   digit. Used on small products where EAN-13 does\n"
+"                                   not fit. Example: prefix <code>248</code> + counter\n"
+"                                   <code>0001</code> → <code>24800013</code>."
+msgstr ""
+"<b>EAN-8</b> — 8 cifre: 7 utili + 1 di controllo. Per prodotti piccoli dove "
+"l'EAN-13 non entra. Esempio: prefisso <code>248</code> + contatore "
+"<code>0001</code> → <code>24800013</code>."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"<b>UPC-A</b> — 12 digits: 11 body digits + 1 check\n"
+"                                   digit. Standard in North America. Example: prefix\n"
+"                                   <code>036000</code> + counter <code>29145</code>\n"
+"                                   → <code>036000291452</code>."
+msgstr ""
+"<b>UPC-A</b> — 12 cifre: 11 utili + 1 di controllo. Standard in Nord "
+"America. Esempio: prefisso <code>036000</code> + contatore "
+"<code>29145</code> → <code>036000291452</code>."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__active
+msgid "Active"
+msgstr "Attivo"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"All conditions below are optional and combined with AND.\n"
+"                                A rule with no condition is the global default (fallback).\n"
+"                                The most specific matching rule wins."
+msgstr ""
+"Tutte le condizioni sotto sono facoltative e combinate in E. Una regola "
+"senza condizioni è quella globale predefinita. Vince la regola "
+"corrispondente più specifica."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Any category"
+msgstr "Qualsiasi categoria"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Any type"
+msgstr "Qualsiasi tipo"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Applies To"
+msgstr "Si applica a"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Archived"
+msgstr "Archiviato"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Auto-generate Barcodes"
+msgstr "Genera codici a barre automaticamente"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_company__barcode_auto_generate
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_config_settings__barcode_auto_generate
+msgid "Auto-generate barcodes on product creation"
+msgstr "Genera codici a barre alla creazione dei prodotti"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid ""
+"Automatically generate a barcode when a product is created, using the "
+"matching rule."
+msgstr ""
+"Genera automaticamente un codice a barre alla creazione di un prodotto, "
+"secondo la regola corrispondente."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Barcode Generation"
+msgstr "Generazione codici a barre"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_barcode_generation_rule
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Barcode Generation Rule"
+msgstr "Regola di generazione codice a barre"
+
+#. module: product_barcode_generator
+#: model:ir.actions.act_window,name:product_barcode_generator.action_barcode_generation_rule
+#: model:ir.ui.menu,name:product_barcode_generator.menu_barcode_generation_rule
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_list
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Barcode Generation Rules"
+msgstr "Regole di generazione codici a barre"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_product__barcode_rule_id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_template__barcode_rule_id
+msgid "Barcode Rule"
+msgstr "Regola codice a barre"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid "Barcode Rule: %s"
+msgstr "Regola codice a barre: %s"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Behaviour"
+msgstr "Comportamento"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__product_type__combo
+msgid "Combo"
+msgstr "Combo"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_res_company
+msgid "Companies"
+msgstr "Aziende"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_res_config_settings
+msgid "Config Settings"
+msgstr "Impostazioni di configurazione"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Configuration"
+msgstr "Configurazione"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Configure Rules"
+msgstr "Configura regole"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__counter_padding
+msgid "Counter Length"
+msgstr "Lunghezza contatore"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__sequence_id
+msgid "Counter Sequence"
+msgstr "Sequenza contatore"
+
+#. module: product_barcode_generator
+#: model_terms:ir.actions.act_window,help:product_barcode_generator.action_barcode_generation_rule
+msgid "Create your first barcode rule"
+msgstr "Crea la tua prima regola codice a barre"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__create_uid
+msgid "Created by"
+msgstr "Creato da"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__create_date
+msgid "Created on"
+msgstr "Creato il"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__custom_template
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__standard__custom
+msgid "Custom Template"
+msgstr "Modello personalizzato"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.res_config_settings_view_form_barcode_gen
+msgid "Define how barcodes are generated per category, type or globally."
+msgstr ""
+"Definisci come generare i codici a barre per categoria, tipo o globalmente."
+
+#. module: product_barcode_generator
+#: model_terms:ir.actions.act_window,help:product_barcode_generator.action_barcode_generation_rule
+msgid ""
+"Define how product barcodes are generated: standard, prefix,\n"
+"               counter and the conditions under which the rule applies."
+msgstr ""
+"Definisci come generare i codici a barre: standard, prefisso, contatore e "
+"condizioni della regola."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__display_name
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_product__display_name
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_template__display_name
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_company__display_name
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "Nome visualizzato"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__standard__ean13
+msgid "EAN-13"
+msgstr "EAN-13"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__standard__ean8
+msgid "EAN-8"
+msgstr "EAN-8"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__sequence_id
+msgid ""
+"Each rule uses its own sequence. Created automatically if left empty when "
+"the rule is saved."
+msgstr ""
+"Ogni regola ha la propria sequenza. Se vuota, viene creata al salvataggio."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Encoding"
+msgstr "Codifica"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_product.py:0
+msgid "Every selected product already has a barcode."
+msgstr "Tutti i prodotti selezionati hanno già un codice a barre."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__prefix
+msgid ""
+"Fixed leading digits: 200 for internal use, or your GS1 company prefix. For "
+"standard encodings the prefix plus the counter must fit the body length "
+"(total length minus the check digit)."
+msgstr ""
+"Cifre iniziali fisse: 200 per uso interno o il tuo prefisso aziendale GS1. "
+"Per le codifiche standard prefisso e contatore devono riempire la lunghezza "
+"utile (lunghezza totale meno la cifra di controllo)."
+
+#. module: product_barcode_generator
+#. odoo-javascript
+#: code:addons/product_barcode_generator/static/src/xml/barcode_generate_field.xml:0
+msgid "Generate"
+msgstr "Genera"
+
+#. module: product_barcode_generator
+#: model:ir.actions.server,name:product_barcode_generator.action_generate_barcode_template
+#: model:ir.actions.server,name:product_barcode_generator.action_generate_barcode_variant
+msgid "Generate Barcodes"
+msgstr "Genera codici a barre"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Global Default"
+msgstr "Predefinita globale"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__is_global_fallback
+msgid "Global Fallback"
+msgstr "Regola globale di riserva"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__product_type__consu
+msgid "Goods"
+msgstr "Beni"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_product__id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_product_template__id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_company__id
+#: model:ir.model.fields,field_description:product_barcode_generator.field_res_config_settings__id
+msgid "ID"
+msgstr "ID"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__on_existing_barcode
+msgid "If Barcode Exists"
+msgstr "Se il codice a barre esiste"
+
+#. module: product_barcode_generator
+#: model:barcode.generation.rule,name:product_barcode_generator.rule_default_ean13
+msgid "Internal EAN-13 (200)"
+msgstr "EAN-13 interno (200)"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__write_uid
+msgid "Last Updated by"
+msgstr "Ultimo aggiornamento di"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__write_date
+msgid "Last Updated on"
+msgstr "Ultimo aggiornamento il"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__priority
+msgid ""
+"Lower value = higher priority when several rules are equally specific. "
+"Specificity (number of matched conditions) is considered first, then this "
+"priority."
+msgstr ""
+"Valore più basso = priorità più alta quando più regole sono ugualmente "
+"specifiche. Conta prima la specificità (numero di condizioni soddisfatte), "
+"poi questa priorità."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__name
+msgid "Name"
+msgstr "Nome"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_list
+msgid "Next #"
+msgstr "Prossimo n."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__rule_count_info
+msgid "Next Number"
+msgstr "Numero successivo"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_product.py:0
+msgid ""
+"No barcode generation rule matches product '%s'. Configure a rule in "
+"Inventory > Configuration > Barcode Generation Rules."
+msgstr ""
+"Nessuna regola di codice a barre corrisponde al prodotto «%s». Configura una"
+" regola in Magazzino > Configurazione > Regole di generazione codici a "
+"barre."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_template.py:0
+msgid "Non-standard barcode prefix"
+msgstr "Prefisso del codice a barre non standard"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__counter_padding
+msgid "Number of digits reserved for the counter (zero-padded)."
+msgstr "Numero di cifre del contatore (riempito con zeri)."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_product_product__barcode_rule_id
+#: model:ir.model.fields,help:product_barcode_generator.field_product_template__barcode_rule_id
+msgid ""
+"Optional. Force a specific barcode generation rule for this product and its "
+"variants. If empty, the matching rule is resolved automatically from "
+"category / type / global rules."
+msgstr ""
+"Facoltativo. Impone una regola specifica per questo prodotto e le sue "
+"varianti. Se vuoto, la regola è scelta automaticamente per categoria, tipo o"
+" regola globale."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__product_type
+msgid ""
+"Optional. If set, the rule applies only to this product type. Leave empty to"
+" match any type."
+msgstr ""
+"Facoltativo. Se impostato, la regola vale solo per questo tipo di prodotto. "
+"Vuoto = qualsiasi tipo."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__category_ids
+msgid ""
+"Optional. If set, the rule applies to these categories and their children. "
+"Leave empty to match any category."
+msgstr ""
+"Facoltativo. Se impostato, la regola vale per queste categorie e le loro "
+"sottocategorie. Vuoto = qualsiasi categoria."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__on_existing_barcode__overwrite
+msgid "Overwrite"
+msgstr "Sovrascrivi"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__prefix
+msgid "Prefix"
+msgstr "Prefisso"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__priority
+msgid "Priority"
+msgstr "Priorità"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_product_template
+msgid "Product"
+msgstr "Prodotto"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__category_ids
+msgid "Product Categories"
+msgstr "Categorie di prodotto"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__product_type
+msgid "Product Type"
+msgstr "Tipo di prodotto"
+
+#. module: product_barcode_generator
+#: model:ir.model,name:product_barcode_generator.model_product_product
+msgid "Product Variant"
+msgstr "Variante prodotto"
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid ""
+"Rule '%(rule)s': the next %(count)s numbers are all used already. Check the "
+"rule's prefix and counter."
+msgstr ""
+"Regola «%(rule)s»: i prossimi %(count)s numeri sono già usati. Controlla "
+"prefisso e contatore della regola."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid ""
+"Rule '%s' (%s): prefix length (%d) + counter length (%d) must equal %d (the "
+"body length before the check digit)."
+msgstr ""
+"Regola «%s» (%s): lunghezza prefisso (%d) + lunghezza contatore (%d) deve "
+"essere %d (lunghezza prima della cifra di controllo)."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid "Rule '%s': a custom template is required for the Custom standard."
+msgstr ""
+"Regola «%s»: lo standard «Modello personalizzato» richiede un modello."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid ""
+"Rule '%s': could not obtain the next number from its sequence. Please check "
+"the rule's Counter Sequence."
+msgstr ""
+"Regola «%s»: impossibile ottenere il numero successivo dalla sequenza. "
+"Controlla la sequenza del contatore."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid ""
+"Rule '%s': generated body '%s' has %d digits, expected %d. Check the prefix "
+"and counter length, or the counter may be exhausted."
+msgstr ""
+"Regola «%s»: il corpo «%s» ha %d cifre, attese %d. Controlla prefisso e "
+"lunghezza del contatore, o il contatore è esaurito."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/barcode_generation_rule.py:0
+msgid "Rule '%s': prefix must contain digits only."
+msgstr "Regola «%s»: il prefisso deve contenere solo cifre."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__product_type__service
+msgid "Service"
+msgstr "Servizio"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__on_existing_barcode__skip
+msgid "Skip (keep existing)"
+msgstr "Salta (mantieni)"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__standard
+msgid "Standard"
+msgstr "Standard"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,field_description:product_barcode_generator.field_barcode_generation_rule__standard_help
+msgid "Standard Info"
+msgstr "Info standard"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Standards Help"
+msgstr "Guida agli standard"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "Supported barcode standards"
+msgstr "Standard di codici a barre supportati"
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__custom_template
+msgid ""
+"Template for the 'Custom' standard. Placeholders: {prefix}, {seq} (zero-"
+"padded counter), {categ} (category id). No check digit is added for custom "
+"templates."
+msgstr ""
+"Modello per lo standard «Modello personalizzato». Segnaposto: {prefix}, "
+"{seq} (contatore con zeri), {categ} (id categoria). Nessuna cifra di "
+"controllo."
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid ""
+"The check digit for EAN-13,\n"
+"                                   EAN-8 and UPC-A is always computed automatically\n"
+"                                   using the GS1 modulo-10 algorithm — you only\n"
+"                                   configure the prefix and counter length."
+msgstr ""
+"La cifra di controllo di EAN-13, EAN-8 e UPC-A è sempre calcolata "
+"automaticamente con l'algoritmo GS1 modulo 10: configuri solo prefisso e "
+"lunghezza del contatore."
+
+#. module: product_barcode_generator
+#. odoo-python
+#: code:addons/product_barcode_generator/models/product_template.py:0
+msgid ""
+"The entered barcode does not start with the prefix '%s' expected by rule "
+"'%s'. Make sure this is intentional."
+msgstr ""
+"Il codice inserito non inizia con il prefisso «%s» previsto dalla regola "
+"«%s». Verifica che sia voluto."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields,help:product_barcode_generator.field_barcode_generation_rule__is_global_fallback
+msgid "True when no condition is set: the rule is the global default."
+msgstr ""
+"Vero se non ci sono condizioni: la regola è quella globale predefinita."
+
+#. module: product_barcode_generator
+#: model:ir.model.fields.selection,name:product_barcode_generator.selection__barcode_generation_rule__standard__upca
+msgid "UPC-A"
+msgstr "UPC-A"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "e.g. 200"
+msgstr "es. 200"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "e.g. Default EAN-13"
+msgstr "es. EAN-13 predefinito"
+
+#. module: product_barcode_generator
+#: model_terms:ir.ui.view,arch_db:product_barcode_generator.barcode_generation_rule_view_form
+msgid "{prefix}{seq}"
+msgstr "{prefix}{seq}"
