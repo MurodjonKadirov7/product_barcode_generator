@@ -18,7 +18,7 @@ import { useService } from "@web/core/utils/hooks";
  *  - reloads the record so the freshly stored barcode appears.
  */
 export class BarcodeGenerateField extends CharField {
-    static template = "product_barcode_generator.BarcodeGenerateField";
+    static template = "product_barcode_auto_generate.BarcodeGenerateField";
     static props = {
         ...CharField.props,
         canGenerate: { type: Boolean, optional: true },

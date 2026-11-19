@@ -7,7 +7,7 @@
         Odoo Studio can move or relabel the Barcode field and the button moves
         with it - nothing is glued via xpath on a sibling node.
     -->
-    <t t-name="product_barcode_generator.BarcodeGenerateField">
+    <t t-name="product_barcode_auto_generate.BarcodeGenerateField">
         <div class="d-flex align-items-center o_field_barcode_generate">
             <span class="flex-grow-1 d-flex align-items-center position-relative">
                 <t t-call="web.CharField"/>

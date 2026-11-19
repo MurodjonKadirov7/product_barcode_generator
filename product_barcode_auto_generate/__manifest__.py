@@ -55,8 +55,8 @@ Put your own GS1 company prefix for products sold outside.
     "auto_install": False,
     "assets": {
         "web.assets_backend": [
-            "product_barcode_generator/static/src/js/barcode_generate_field.js",
-            "product_barcode_generator/static/src/xml/barcode_generate_field.xml",
+            "product_barcode_auto_generate/static/src/js/barcode_generate_field.js",
+            "product_barcode_auto_generate/static/src/xml/barcode_generate_field.xml",
         ],
     },
 }

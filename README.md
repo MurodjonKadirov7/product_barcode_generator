@@ -3,7 +3,7 @@
 An Odoo 19 module that gives every new product and variant a valid barcode:
 EAN-13, EAN-8 or UPC-A with the GS1 check digit, or a custom template.
 
-![Product Barcode Generator](product_barcode_generator/static/description/banner.png)
+![Product Barcode Generator](product_barcode_auto_generate/static/description/banner.png)
 
 ## Features
 
@@ -25,7 +25,7 @@ EAN-13, EAN-8 or UPC-A with the GS1 check digit, or a custom template.
 ## Installation
 
 Buy and download the module from Odoo Apps, then copy the
-`product_barcode_generator` folder into a directory on your `addons_path`,
+`product_barcode_auto_generate` folder into a directory on your `addons_path`,
 for example:
 
 ```ini
