@@ -261,7 +261,8 @@ class BarcodeGenerationRule(models.Model):
         products = self.env["product.product"].sudo().with_context(active_test=False)
         if products.search_count([("barcode", "=", barcode)], limit=1):
             return True
-        return bool(self.env["product.uom"].sudo().search_count(
+        # 18.0: packaging barcodes live on product.packaging (product.uom is 19.0+)
+        return bool(self.env["product.packaging"].sudo().search_count(
             [("barcode", "=", barcode)], limit=1))
 
     def _build_barcode(self, product=None):

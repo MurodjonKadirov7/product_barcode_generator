@@ -4,7 +4,7 @@
     # 19.0.2.0.0: Odoo Apps edition. Barcodes on every variant, numbers in use
     #             skipped, auto-generation switch per company that can really
     #             be turned off, internal prefix 200 by default.
-    "version": "19.0.2.0.1",
+    "version": "18.0.2.0.1",
     "summary": "Valid EAN-13, EAN-8 and UPC-A barcodes for every product and "
                "variant, with check digits, rules by category or type and "
                "your own prefix",
