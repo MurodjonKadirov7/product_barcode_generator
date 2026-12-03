@@ -4,7 +4,7 @@
     # 19.0.2.0.0: Odoo Apps edition. Barcodes on every variant, numbers in use
     #             skipped, auto-generation switch per company that can really
     #             be turned off, internal prefix 200 by default.
-    "version": "19.0.2.0.1",
+    "version": "20.0.2.0.1",
     "summary": "Valid EAN-13, EAN-8 and UPC-A barcodes for every product and "
                "variant, with check digits, rules by category or type and "
                "your own prefix",
@@ -38,7 +38,7 @@ Put your own GS1 company prefix for products sold outside.
     "license": "LGPL-3",
     "depends": ["product", "stock"],
     "data": [
-        "security/ir.model.access.csv",
+        "security/ir.access.csv",
         "data/barcode_generation_rule_data.xml",
         "views/barcode_generation_rule_views.xml",
         "views/product_template_views.xml",

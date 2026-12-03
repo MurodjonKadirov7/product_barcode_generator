@@ -1,6 +1,6 @@
 # Product Barcode Generator
 
-An Odoo 19 module that gives every new product and variant a valid barcode:
+An Odoo 20 module that gives every new product and variant a valid barcode:
 EAN-13, EAN-8 or UPC-A with the GS1 check digit, or a custom template.
 
 ![Product Barcode Generator](product_barcode_auto_generate/static/description/banner.png)
@@ -18,7 +18,7 @@ EAN-13, EAN-8 or UPC-A with the GS1 check digit, or a custom template.
 - Every variant gets its own barcode.
 - Numbers already used by a product or a packaging are skipped.
 - Default rule: EAN-13 with prefix 200 (GS1 range for internal use).
-- Odoo 19 Community and Enterprise; depends on `product` and `stock`.
+- Odoo 20 Community and Enterprise; depends on `product` and `stock`.
 - Translations: English, Russian, Uzbek, German, Spanish, French, Italian,
   Portuguese (Brazil), Turkish, Polish, Arabic, Chinese (Simplified).
 

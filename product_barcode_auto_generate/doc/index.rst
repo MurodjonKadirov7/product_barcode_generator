@@ -62,5 +62,5 @@ generate its barcode.
 Requirements
 ============
 
-* Odoo 19, Community or Enterprise.
+* Odoo 20, Community or Enterprise.
 * Depends on ``product`` and ``stock``.

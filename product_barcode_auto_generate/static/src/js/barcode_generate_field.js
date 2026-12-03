@@ -1,8 +1,9 @@
 /** @odoo-module **/
 
 import { registry } from "@web/core/registry";
-import { CharField, charField } from "@web/views/fields/char/char_field";
+import { CharField, charField, charFieldProps } from "@web/views/fields/char/char_field";
 import { useService } from "@web/core/utils/hooks";
+import { t, useProps } from "@odoo/owl";
 
 /**
  * Barcode field with an inline "Generate" button.
@@ -19,10 +20,12 @@ import { useService } from "@web/core/utils/hooks";
  */
 export class BarcodeGenerateField extends CharField {
     static template = "product_barcode_auto_generate.BarcodeGenerateField";
-    static props = {
-        ...CharField.props,
-        canGenerate: { type: Boolean, optional: true },
-    };
+    // 20.0: CharField declares its props with useProps(charFieldProps), and
+    // useProps only defines the keys it is given.
+    props = useProps({
+        ...charFieldProps,
+        canGenerate: t.boolean().optional(),
+    });
 
     setup() {
         super.setup();

@@ -12,10 +12,10 @@
             <span class="flex-grow-1 d-flex align-items-center position-relative">
                 <t t-call="web.CharField"/>
             </span>
-            <button t-if="showGenerateButton"
+            <button t-if="this.showGenerateButton"
                     type="button"
                     class="btn btn-link ms-2 p-0 text-nowrap o_barcode_generate_btn"
-                    t-on-click="onGenerateClick">
+                    t-on-click="this.onGenerateClick">
                 Generate
             </button>
         </div>

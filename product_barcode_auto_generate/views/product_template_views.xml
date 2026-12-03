@@ -41,16 +41,8 @@
         </field>
     </record>
 
-    <record id="product_variant_easy_edit_view_barcode_gen" model="ir.ui.view">
-        <field name="name">product.product.variant.form.barcode.generator</field>
-        <field name="model">product.product</field>
-        <field name="inherit_id" ref="product.product_variant_easy_edit_view"/>
-        <field name="arch" type="xml">
-            <field name="barcode" position="attributes">
-                <attribute name="widget">barcode_generate</attribute>
-            </field>
-        </field>
-    </record>
+    <!-- 20.0: variants are edited in product_normal_form_view (above); the
+         19.0 product_variant_easy_edit_view no longer exists. -->
 
     <!-- Actions menu: generate for many products at once, variants included. -->
     <record id="action_generate_barcode_template" model="ir.actions.server">
