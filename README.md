@@ -46,7 +46,7 @@ On odoo.sh, commit the folder to your project repository.
 
 ## License
 
-Odoo Proprietary License v1.0 (OPL-1). See [LICENSE](LICENSE).
+GNU Lesser General Public License v3 (LGPL-3). See [LICENSE](LICENSE).
 
 ## Author
 

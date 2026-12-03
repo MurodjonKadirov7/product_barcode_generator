@@ -1,10 +1,10 @@
-# Copyright todoo.uz. License OPL-1 (Odoo Proprietary License v1.0).
+# Copyright todoo.uz. License LGPL-3 (GNU Lesser General Public License v3).
 {
     "name": "Product Barcode Generator (EAN-13, EAN-8, UPC-A)",
     # 19.0.2.0.0: Odoo Apps edition. Barcodes on every variant, numbers in use
     #             skipped, auto-generation switch per company that can really
     #             be turned off, internal prefix 200 by default.
-    "version": "19.0.2.0.0",
+    "version": "19.0.2.0.1",
     "summary": "Valid EAN-13, EAN-8 and UPC-A barcodes for every product and "
                "variant, with check digits, rules by category or type and "
                "your own prefix",
@@ -35,9 +35,7 @@ Put your own GS1 company prefix for products sold outside.
     "maintainer": "todoo.uz",
     "support": "info@todoo.uz",
     "website": "https://todoo.uz",
-    "license": "OPL-1",
-    "price": 7.0,
-    "currency": "USD",
+    "license": "LGPL-3",
     "depends": ["product", "stock"],
     "data": [
         "security/ir.model.access.csv",
